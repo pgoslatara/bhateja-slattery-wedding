@@ -70,7 +70,7 @@ that occurs when stacking the header onto a single-row FILTER result.
 **In `A1`** (header — copies the column labels from `submissions`):
 
 ```
-=submissions!A1:M1
+=ARRAYFORMULA(submissions!A1:M1)
 ```
 
 **In `A2`** (body — deduped, latest-per-WhatsApp rows, spills downward):

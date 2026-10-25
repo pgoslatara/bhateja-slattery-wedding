@@ -72,6 +72,7 @@ Non-obvious mechanics learnt while building this codebase. Read first; refer bac
 ## Google Sheets formulas
 
 - `MATCH(array, array, 0)` does **not** natively iterate over an array first argument in Sheets. `ARRAYFORMULA(MATCH(keys, keys, 0))` *also* silently collapses to a scalar `1` when both arguments are the same vector — the broadcast doesn't happen as expected. Use `MAP(keys, LAMBDA(k, MATCH(k, keys, 0)))` to force per-element iteration. This bit the `latest` view's first-occurrence dedup mask, leaving only the topmost row.
+- A bare range reference like `=submissions!A1:M1` does **not** spill in Sheets; it returns only the first cell. Wrap it in `ARRAYFORMULA(...)`. Spilled formulas also show `#REF!` if any cell in the spill area holds a value (e.g. a stray note typed into the `latest` tab), so keep the whole spill area empty.
 - `{header; body}` array literals fail with "missing values for one or more rows" when `FILTER` returns a single row (Sheets sometimes returns a 1D vector instead of a 1×N array). Workaround: split across two cells.
 - `INDEX(arr, 0, n)` does **not** reliably return a column vector when `arr` is an in-memory array (the result of `SORT`/`FILTER`/etc) rather than a sheet range — it sometimes returns a 1-row vector, which collapses any downstream mask. Use `CHOOSECOLS(arr, n)` instead for column extraction on array values. This caused the `latest` view in the RSVP sheet to error with "FILTER has mismatched range sizes" once real data landed.
 
