@@ -43,6 +43,12 @@ vendors:
     website: https://drive.google.com
     # instagram: https://www.instagram.com/example
     note: This wedding would not be possible without many many Google Sheets.
+  - slug: whatsapp
+    name: WhatsApp
+    category: Communication
+    website: https://www.whatsapp.com
+    # instagram: https://www.instagram.com/example
+    note: For the endless group chats that kept everyone in the loop.
 ---
 
 These are the people who made our day happen. We can't recommend them enough.

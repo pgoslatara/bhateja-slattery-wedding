@@ -1,6 +1,6 @@
 ---
 title: धन्यवाद
-enHash: a102522b8b02f003f0bf55896ed2fb71bf3d36079ccb6f55778b3d97bbef465c
+enHash: 93521d06d17c63712d57a2c4ae1561fc3dfdf842d77f8fbf079be42e598ebab7
 vendors:
   - slug: chom-chom-pantry
     name: Chom Chom Pantry
@@ -44,6 +44,12 @@ vendors:
     website: https://drive.google.com
     # instagram: https://www.instagram.com/example
     note: यह शादी बहुत सारी Google Sheets के बिना संभव नहीं होती।
+  - slug: whatsapp
+    name: WhatsApp
+    category: संचार
+    website: https://www.whatsapp.com
+    # instagram: https://www.instagram.com/example
+    note: उन अनगिनत ग्रुप चैट्स के लिए, जिन्होंने सबको हर बात की जानकारी दी।
 ---
 
 ये वे लोग हैं जिन्होंने हमारे दिन को संभव बनाया। हम इन्हें दिल से सुझाते हैं।
