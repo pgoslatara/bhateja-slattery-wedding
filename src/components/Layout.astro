@@ -238,6 +238,8 @@ const cfToken = import.meta.env.PROD ? site.analytics?.cloudflareToken : undefin
     display: block;
     /* Softened so the hero date/countdown read cleanly against it. */
     opacity: 0.55;
+    /* Multiply makes the painting's white paper border take on the cream page background. */
+    mix-blend-mode: multiply;
   }
   .site-bg::before {
     content: '';
