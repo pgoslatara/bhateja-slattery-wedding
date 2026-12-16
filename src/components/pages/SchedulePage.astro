@@ -16,7 +16,7 @@ const s = t(lang);
 const siteRaw = readFileSync(resolve(process.cwd(), 'src/content/site.yaml'), 'utf8');
 const site = siteSchema.parse(yaml.load(siteRaw)) as SiteConfig;
 
-const instagramUrl = 'https://www.instagram.com/bigtreevillagurgaon/';
+const instagramUrl = 'https://www.instagram.com/offclock.on.life/reel/DeqYfkRv6ZS/';
 
 const all = await getCollection('schedule', e => e.id.endsWith(`.${lang}.md`));
 const items = all.sort((a, b) => a.data.day - b.data.day || a.data.order - b.data.order);
@@ -50,6 +50,7 @@ const days = [...byDay.entries()].sort(([a], [b]) => a - b);
       <>
         <p>
           Both days take place at <strong><a href={site.venue.mapUrl} target="_blank" rel="noopener">{site.venue.name}</a></strong>, on the southern edge of Gurgaon (near <strong>Kadarpur</strong>).
+          The venue is relatively new and doesn't have a proper listing on Google Maps yet, so the map link points to its location rather than a named place.
         </p>
         <p>
           For a preview of the venue, see <a href={instagramUrl} target="_blank" rel="noopener">Instagram</a>.
@@ -59,6 +60,7 @@ const days = [...byDay.entries()].sort(([a], [b]) => a - b);
       <>
         <p>
           दोनों दिन के कार्यक्रम <strong><a href={site.venue.mapUrl} target="_blank" rel="noopener">{site.venue.name}</a></strong> में होंगे, गुड़गांव के दक्षिणी छोर पर (<strong>कादरपुर</strong> के पास)।
+          यह स्थल अपेक्षाकृत नया है और अभी Google Maps पर इसकी पूरी लिस्टिंग नहीं है, इसलिए मैप लिंक किसी नामित जगह के बजाय इसकी लोकेशन दिखाता है।
         </p>
         <p>
           स्थल की झलक देखने के लिए <a href={instagramUrl} target="_blank" rel="noopener">Instagram</a> देखें।
